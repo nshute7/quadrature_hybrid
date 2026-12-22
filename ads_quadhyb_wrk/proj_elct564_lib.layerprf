@@ -1,0 +1,11 @@
+<!DOCTYPE DisplayAttributes>
+<Lpp_Differences_List>
+    <LPP layer="boardBound" purpose="drawing" visible="0"/>
+    <LPP layer="cond2" purpose="drawing" visible="0"/>
+    <LPP layer="cond_cond2" purpose="drawing" visible="0"/>
+    <LPP layer="scratch" purpose="drawing" visible="0"/>
+    <LPP layer="silk_screen2" purpose="drawing" visible="0"/>
+    <LPP layer="silk_screen" purpose="drawing" visible="0"/>
+    <LPP layer="silkscreenBottom" purpose="drawing" visible="0"/>
+    <LPP layer="silkscreenTop" purpose="drawing" visible="0"/>
+</Lpp_Differences_List>

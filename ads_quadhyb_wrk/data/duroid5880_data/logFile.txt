@@ -1,0 +1,24 @@
+
+hpeesofsim (*) 640.shp Mar 23 2026, MINT version 5
+    (64-bit windows built: Tue Mar 24, 2026 04:31:30 +0000)
+
+***** Simulation started at Thu Nov 19 00:51:27 2026
+      Running on host: "COELCT-2556"
+      In Directory: "C:\Users\nshute\Downloads\proj_elct564_wrk\data"
+      Process ID: 30216
+
+
+SP SP1[1] <proj_elct564_lib:duroid5880:schematic>   freq=(1.45 GHz->3.45 GHz)
+
+
+Resource usage:
+    Total CPU time            =     2.42 seconds.
+    Simulation stopwatch time =     0.15 seconds.
+    Total stopwatch time      =    23.77 seconds.
+
+    Memory used:  125 MBytes
+
+    Max threads used:  36
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+

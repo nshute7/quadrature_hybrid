@@ -1,0 +1,40 @@
+<!DOCTYPE DisplayAttributes>
+<Lpp_Differences_List>
+    <LPP layer="ads_annotate" purpose="ads_drawing1" visible="0"/>
+    <LPP layer="ads_annotate" purpose="ads_drawing2" visible="0"/>
+    <LPP layer="ads_annotate" purpose="ads_drawing3" visible="0"/>
+    <LPP layer="ads_annotate" purpose="ads_drawing4" visible="0"/>
+    <LPP layer="ads_annotate" purpose="ads_drawing5" visible="0"/>
+    <LPP layer="ads_annotate" purpose="ads_drawing6" visible="0"/>
+    <LPP layer="ads_annotate" purpose="ads_drawing7" visible="0"/>
+    <LPP layer="ads_annotate" purpose="ads_drawing8" visible="0"/>
+    <LPP layer="ads_annotate" purpose="ads_drawing9" visible="0"/>
+    <LPP layer="ads_annotate" purpose="drawing" visible="0"/>
+    <LPP layer="ads_device" purpose="ads_annotate" visible="0"/>
+    <LPP layer="ads_device" purpose="ads_drawing1" visible="0"/>
+    <LPP layer="ads_device" purpose="ads_drawing3" visible="0"/>
+    <LPP layer="ads_device" purpose="ads_drawing4" visible="0"/>
+    <LPP layer="ads_device" purpose="ads_drawing5" visible="0"/>
+    <LPP layer="ads_device" purpose="ads_drawing6" visible="0"/>
+    <LPP layer="ads_device" purpose="ads_drawing7" visible="0"/>
+    <LPP layer="ads_device" purpose="ads_label" visible="0"/>
+    <LPP layer="ads_device" purpose="drawing" visible="0"/>
+    <LPP layer="ads_drc_error" purpose="drawing" visible="0"/>
+    <LPP layer="ads_instance" purpose="ads_label" visible="0"/>
+    <LPP layer="ads_instance" protect="0" purpose="drawing"/>
+    <LPP layer="ads_pin" purpose="ads_label" visible="0"/>
+    <LPP layer="ads_text" purpose="drawing" visible="0"/>
+    <LPP layer="ads_wire" purpose="ads_label" visible="0"/>
+    <LPP layer="ads_wire" purpose="drawing" visible="0"/>
+    <LPP layer="ads_y7" purpose="drawing" visible="0"/>
+    <LPP layer="ads_y8" purpose="drawing" visible="0"/>
+    <LPP layer="ads_y9" purpose="ads_drawing1" visible="0"/>
+    <LPP layer="ads_y9" purpose="ads_drawing2" visible="0"/>
+    <LPP layer="ads_y9" purpose="ads_drawing3" visible="0"/>
+    <LPP layer="ads_y9" purpose="ads_drawing4" visible="0"/>
+    <LPP layer="ads_y9" purpose="ads_drawing5" visible="0"/>
+    <LPP layer="ads_y9" purpose="ads_drawing6" visible="0"/>
+    <LPP layer="ads_y9" purpose="ads_drawing7" visible="0"/>
+    <LPP layer="ads_y9" purpose="ads_drawing8" visible="0"/>
+    <LPP layer="ads_y9" purpose="ads_drawing9" visible="0"/>
+</Lpp_Differences_List>

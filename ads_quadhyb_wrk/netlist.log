@@ -1,0 +1,69 @@
+; Top Design: "proj_elct564_lib:duroid5880:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="proj_elct564_lib:duroid5880:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+model MSub1 MSUB H=1.6 mm Er=2.2 Mur=1 Cond=5.6e7 Hu=1e+33 mm T=0.035 mm TanD=0.0004 Rough=0 mm DielectricLossModel=1 FreqForEpsrTanD=1.0 GHz LowFreqForTanD=1.0 kHz HighFreqForTanD=1.0 THz RoughnessModel=2 
+
+W1=5.43389 opt{ 4 to 6 }
+W2=8.62827 opt{ 7 to 9 }
+L1=18.5799 opt{ 12 to 25 }
+L2=17.0905 opt{ 12 to 25 }
+L_launch=10
+MLIN2:TL2  N__2 P2 Subst="MSub1" W=W1 mm L=L_launch mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL1  P1 N__1 Subst="MSub1" W=W1 mm L=L_launch mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL3  P4 N__5 Subst="MSub1" W=W1 mm L=L_launch mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL4  N__6 P3 Subst="MSub1" W=W1 mm L=L_launch mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MTEE_ADS:Tee1  N__1 N__20 N__24 Subst="MSub1" W1=W1 mm W2=W2 mm W3=W1 mm 
+MTEE_ADS:Tee2  N__2 N__21 N__26 Subst="MSub1" W1=W1 mm W2=W2 mm W3=W1 mm 
+MTEE_ADS:Tee3  N__5 N__22 N__25 Subst="MSub1" W1=W1 mm W2=W2 mm W3=W1 mm 
+MTEE_ADS:Tee4  N__6 N__23 N__27 Subst="MSub1" W1=W1 mm W2=W2 mm W3=W1 mm 
+MLIN2:TL5  N__20 N__21 Subst="MSub1" W=W2 mm L=L2 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL6  N__22 N__23 Subst="MSub1" W=W2 mm L=L2 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL7  N__24 N__25 Subst="MSub1" W=W1 mm L=L1 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+MLIN2:TL8  N__26 N__27 Subst="MSub1" W=W1 mm L=L1 mm Wall1=2.5000000000000002e+28 mm Wall2=2.5000000000000002e+28 mm Mod=1 
+Port:TermG1  P1 0 Num=1 Z=50 Ohm Noise=yes 
+Port:TermG2  P2 0 Num=2 Z=50 Ohm Noise=yes 
+Port:TermG3  P4 0 Num=3 Z=50 Ohm Noise=yes 
+Port:TermG4  P3 0 Num=4 Z=50 Ohm Noise=yes 
+S_Param:SP1 CalcS=yes CalcY=no CalcZ=no GroupDelayAperture=1e-4 FreqConversion=no FreqConversionPort=1 StatusLevel=2 CalcNoise=no SortNoise=0 BandwidthForNoise=1.0 Hz DevOpPtLevel=0 SPSS_WSP=yes \
+SweepVar="freq" SweepPlan="SP1_stim" OutputPlan="SP1_Output" 
+
+SweepPlan: SP1_stim Start=1.45 GHz Stop=3.45 GHz Lin=400 
+
+OutputPlan:SP1_Output \
+      Type="Output" \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2
+
+#load "python","LinearCollapse"
+Component Module="LinearCollapse" Type="ModelExtractor" NetworkRepresentation=2
+
+Optim:"Optim1" OptimType="random" ErrorForm="L2" SAProgressReport=0 MaxIters=300 P=2 DesiredError=0.0 StatusLevel=4 FinalAnalysis="None" NormalizeGoals=yes SetBestValues=yes SaveSolns=yes SaveGoals=yes SaveOptimVars=no UpdateDataset=yes SaveNominal=no SaveAllIterations=no UseAllOptVars=yes UseAllGoals=yes SaveCurrentEF=no InitialTempControlMode=0 SANumTrialsPerIter=10 NumShootsPerIter=20 SATempControlAlpha=0.8 CoranaSkip=0.0 EnableCockpit=yes NormalizeError=yes SaveAllTrials=no UseAdvTermCriteria=no CostRelativeTol=1.0e-8 LimitOfContSmallImprovement=5 
+
+OptimGoal:OptimGoal1 Expr="dB(S(4,1)) - dB(S(2,1))" SimInstanceName="SP1" Weight=0.1 \
+IndepVar[1]="freq" \
+SpecLimitLine[1]="OptimGoal1_limit1" 
+SpecLimitLine:"OptimGoal1_limit1" Type="Inside" Min=-0.6 Max=0.6 Weight=1.0 \
+IndepVar[1]="freq" IndepMin[1]=2.4e9 IndepMax[1]=2.5e9 
+OptimGoal:OptimGoal2 Expr="dB(S(2,1))" SimInstanceName="SP1" Weight=1.0 \
+IndepVar[1]="freq" \
+SpecLimitLine[1]="OptimGoal2_limit1" 
+SpecLimitLine:"OptimGoal2_limit1" Type="Inside" Min=-3.1 Max=-2.9 Weight=1.0 \
+IndepVar[1]="freq" IndepMin[1]=2.4e9 IndepMax[1]=2.5e9 
+OptimGoal:OptimGoal3 Expr="dB(S(3,1))" SimInstanceName="SP1" Weight=1 \
+IndepVar[1]="freq" \
+SpecLimitLine[1]="OptimGoal3_limit1" 
+SpecLimitLine:"OptimGoal3_limit1" Type="LessThan" Max=-30 Weight=1.0 \
+IndepVar[1]="freq" IndepMin[1]=2.4e9 IndepMax[1]=2.5e9 
+OptimGoal:OptimGoal4 Expr="dB(S(1,1))" SimInstanceName="SP1" Weight=1 \
+IndepVar[1]="freq" \
+SpecLimitLine[1]="OptimGoal4_limit1" 
+SpecLimitLine:"OptimGoal4_limit1" Type="LessThan" Max=-30 Weight=1.0 \
+IndepVar[1]="freq" IndepMin[1]=2.4e9 IndepMax[1]=2.5e9 
+OptimGoal:OptimGoal5 Expr="unwrap(phase(S(4,1))) - unwrap(phase(dB(S(2,1))))" SimInstanceName="SP1" Weight=0.0 \
+IndepVar[1]="freq" \
+SpecLimitLine[1]="OptimGoal5_limit1" 
+SpecLimitLine:"OptimGoal5_limit1" Type="Inside" Min=85 Max=95 Weight=1.0 \
+IndepVar[1]="freq" IndepMin[1]=2.4e9 IndepMax[1]=2.5e9 

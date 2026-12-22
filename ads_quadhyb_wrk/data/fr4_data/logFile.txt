@@ -1,0 +1,346 @@
+
+hpeesofsim (*) 640.shp Mar 23 2026, MINT version 5
+    (64-bit windows built: Tue Mar 24, 2026 04:31:30 +0000)
+
+***** Simulation started at Wed Nov 18 17:18:59 2026
+      Running on host: "COELCT-2556"
+      In Directory: "C:\Users\nshute\Downloads\proj_elct564_wrk\data"
+      Process ID: 28592
+
+
+OPTIM Optim1[1] <proj_elct564_lib:fr4:schematic>  optIter=(0->300)
+Optim1: Seed = 1660985765
+
+SP Optim1[1].SP1[0] <proj_elct564_lib:fr4:schematic>  optIter=0  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #0:
+  CurrentEF: 0.628578955290687
+  Optimization variables:
+    L1 = 16.763
+    L2 = 16.382
+    W1 = 3.059
+    W2 = 5.235
+
+SP Optim1[1].SP1[1] <proj_elct564_lib:fr4:schematic>  optIter=1  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #1:
+  CurrentEF: 0.55034386938792
+  Optimization variables:
+    L1 = 15.13417847436197
+    L2 = 17.20940944162438
+    W1 = 3.100920405319709
+    W2 = 5.15564109396703
+
+SP Optim1[1].SP1[3] <proj_elct564_lib:fr4:schematic>  optIter=3  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #3:
+  CurrentEF: 0.0344310627726183
+  Optimization variables:
+    L1 = 14.98037083109476
+    L2 = 14.69030413062011
+    W1 = 3.03004694829446
+    W2 = 5.264157477339502
+
+SP Optim1[1].SP1[11] <proj_elct564_lib:fr4:schematic>  optIter=11  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #11:
+  CurrentEF: 0.0212271250133676
+  Optimization variables:
+    L1 = 14.29455157231976
+    L2 = 14.88411412932137
+    W1 = 3.133171518660046
+    W2 = 5.335631601677033
+
+SP Optim1[1].SP1[14] <proj_elct564_lib:fr4:schematic>  optIter=14  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #14:
+  CurrentEF: 0.0112106385695619
+  Optimization variables:
+    L1 = 13.82934644622297
+    L2 = 14.86816549126247
+    W1 = 3.181591598606343
+    W2 = 5.330579591073839
+
+SP Optim1[1].SP1[21] <proj_elct564_lib:fr4:schematic>  optIter=21  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #21:
+  CurrentEF: 0.00701325985360701
+  Optimization variables:
+    L1 = 14.01387762204586
+    L2 = 14.63379286736675
+    W1 = 3.16310464114125
+    W2 = 5.35620320285724
+
+SP Optim1[1].SP1[22] <proj_elct564_lib:fr4:schematic>  optIter=22  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #22:
+  CurrentEF: 0.00581738320257114
+  Optimization variables:
+    L1 = 14.0997870593861
+    L2 = 14.44761002697153
+    W1 = 3.196622251489374
+    W2 = 5.415798382532351
+
+SP Optim1[1].SP1[45] <proj_elct564_lib:fr4:schematic>  optIter=45  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #45:
+  CurrentEF: 0.00557510606938162
+  Optimization variables:
+    L1 = 14.1785132041162
+    L2 = 14.39159529911539
+    W1 = 3.185953472877836
+    W2 = 5.413225513289392
+
+SP Optim1[1].SP1[46] <proj_elct564_lib:fr4:schematic>  optIter=46  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #46:
+  CurrentEF: 0.00553564762992371
+  Optimization variables:
+    L1 = 14.47140579857109
+    L2 = 14.30734451512939
+    W1 = 3.180403542295434
+    W2 = 5.397900959636967
+
+SP Optim1[1].SP1[48] <proj_elct564_lib:fr4:schematic>  optIter=48  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #48:
+  CurrentEF: 0.00540532595487056
+  Optimization variables:
+    L1 = 14.34758833610949
+    L2 = 14.33248289296201
+    W1 = 3.175959993417853
+    W2 = 5.393389279085188
+
+SP Optim1[1].SP1[54] <proj_elct564_lib:fr4:schematic>  optIter=54  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #54:
+  CurrentEF: 0.00533271341070464
+  Optimization variables:
+    L1 = 14.38920112069047
+    L2 = 14.25160222165144
+    W1 = 3.181312820664042
+    W2 = 5.402834258081308
+
+SP Optim1[1].SP1[55] <proj_elct564_lib:fr4:schematic>  optIter=55  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #55:
+  CurrentEF: 0.00510380613405193
+  Optimization variables:
+    L1 = 14.5809549563013
+    L2 = 14.13351486337079
+    W1 = 3.171699308036627
+    W2 = 5.402318315977539
+
+SP Optim1[1].SP1[56] <proj_elct564_lib:fr4:schematic>  optIter=56  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #56:
+  CurrentEF: 0.00460453161707526
+  Optimization variables:
+    L1 = 14.60856417835346
+    L2 = 14.09548382174948
+    W1 = 3.187604612351473
+    W2 = 5.421777005733996
+
+SP Optim1[1].SP1[60] <proj_elct564_lib:fr4:schematic>  optIter=60  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #60:
+  CurrentEF: 0.00445841605213507
+  Optimization variables:
+    L1 = 14.74034735250704
+    L2 = 13.97043952043853
+    W1 = 3.197264390650166
+    W2 = 5.425133893928766
+
+SP Optim1[1].SP1[62] <proj_elct564_lib:fr4:schematic>  optIter=62  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #62:
+  CurrentEF: 0.00443351079596473
+  Optimization variables:
+    L1 = 14.73499384928345
+    L2 = 14.01958947948124
+    W1 = 3.187528862163068
+    W2 = 5.420360889192157
+
+SP Optim1[1].SP1[70] <proj_elct564_lib:fr4:schematic>  optIter=70  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #70:
+  CurrentEF: 0.00433777412007211
+  Optimization variables:
+    L1 = 14.74343704327548
+    L2 = 13.99007646497578
+    W1 = 3.197086867436771
+    W2 = 5.426722040483066
+
+SP Optim1[1].SP1[72] <proj_elct564_lib:fr4:schematic>  optIter=72  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #72:
+  CurrentEF: 0.00423601842841002
+  Optimization variables:
+    L1 = 14.7806253032478
+    L2 = 13.97079161054745
+    W1 = 3.194005395486123
+    W2 = 5.434451007455233
+
+SP Optim1[1].SP1[78] <proj_elct564_lib:fr4:schematic>  optIter=78  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #78:
+  CurrentEF: 0.00412610665123269
+  Optimization variables:
+    L1 = 14.88618425433514
+    L2 = 13.90069103627959
+    W1 = 3.195023719482852
+    W2 = 5.434133217253698
+
+SP Optim1[1].SP1[87] <proj_elct564_lib:fr4:schematic>  optIter=87  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #87:
+  CurrentEF: 0.00408518959922973
+  Optimization variables:
+    L1 = 14.89987168692223
+    L2 = 13.89431489565658
+    W1 = 3.198387707823474
+    W2 = 5.436911928227689
+
+SP Optim1[1].SP1[94] <proj_elct564_lib:fr4:schematic>  optIter=94  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #94:
+  CurrentEF: 0.00404989182152678
+  Optimization variables:
+    L1 = 14.9593503576149
+    L2 = 13.84996808697879
+    W1 = 3.195891862582462
+    W2 = 5.439138098369818
+
+SP Optim1[1].SP1[97] <proj_elct564_lib:fr4:schematic>  optIter=97  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #97:
+  CurrentEF: 0.00403909986065163
+  Optimization variables:
+    L1 = 15.00432564506615
+    L2 = 13.80980790167918
+    W1 = 3.195119946271861
+    W2 = 5.435378267154409
+
+SP Optim1[1].SP1[102] <proj_elct564_lib:fr4:schematic>  optIter=102  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #102:
+  CurrentEF: 0.00400407148991367
+  Optimization variables:
+    L1 = 14.99249339832379
+    L2 = 13.81720286788795
+    W1 = 3.196962485509183
+    W2 = 5.440142166723723
+
+SP Optim1[1].SP1[108] <proj_elct564_lib:fr4:schematic>  optIter=108  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #108:
+  CurrentEF: 0.00400309544032505
+  Optimization variables:
+    L1 = 14.98985135051012
+    L2 = 13.82971642388781
+    W1 = 3.198201548682935
+    W2 = 5.441661307262823
+
+SP Optim1[1].SP1[111] <proj_elct564_lib:fr4:schematic>  optIter=111  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #111:
+  CurrentEF: 0.00398282897953681
+  Optimization variables:
+    L1 = 14.99275721792172
+    L2 = 13.82661489359806
+    W1 = 3.199991844317942
+    W2 = 5.442969997860649
+
+SP Optim1[1].SP1[118] <proj_elct564_lib:fr4:schematic>  optIter=118  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #118:
+  CurrentEF: 0.00395856015938058
+  Optimization variables:
+    L1 = 15.00498495308414
+    L2 = 13.81209348817612
+    W1 = 3.199917956099295
+    W2 = 5.444890324233704
+
+SP Optim1[1].SP1[125] <proj_elct564_lib:fr4:schematic>  optIter=125  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #125:
+  CurrentEF: 0.00395616446095904
+  Optimization variables:
+    L1 = 15.0171922144196
+    L2 = 13.79487313799506
+    W1 = 3.198751765676091
+    W2 = 5.444915469437222
+
+SP Optim1[1].SP1[126] <proj_elct564_lib:fr4:schematic>  optIter=126  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #126:
+  CurrentEF: 0.00394556567262983
+  Optimization variables:
+    L1 = 15.04156582597275
+    L2 = 13.77332126647462
+    W1 = 3.19868809560044
+    W2 = 5.444155058078942
+
+SP Optim1[1].SP1[127] <proj_elct564_lib:fr4:schematic>  optIter=127  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #127:
+  CurrentEF: 0.00391971895041046
+  Optimization variables:
+    L1 = 15.05064391856218
+    L2 = 13.77007227049509
+    W1 = 3.19979816933655
+    W2 = 5.445433297105086
+
+SP Optim1[1].SP1[230] <proj_elct564_lib:fr4:schematic>  optIter=230  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #230:
+  CurrentEF: 0.00391971219977841
+  Optimization variables:
+    L1 = 15.09462748664553
+    L2 = 13.72845917220399
+    W1 = 3.199258715961019
+    W2 = 5.447870677058047
+
+SP Optim1[1].SP1[249] <proj_elct564_lib:fr4:schematic>  optIter=249  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #249:
+  CurrentEF: 0.00391487582865192
+  Optimization variables:
+    L1 = 15.11158610361919
+    L2 = 13.71244943062837
+    W1 = 3.199654994020371
+    W2 = 5.450381266424555
+
+SP Optim1[1].SP1[275] <proj_elct564_lib:fr4:schematic>  optIter=275  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #275:
+  CurrentEF: 0.00390987889694989
+  Optimization variables:
+    L1 = 15.1093627035324
+    L2 = 13.73119754256995
+    W1 = 3.199176771570309
+    W2 = 5.448187372943927
+
+SP Optim1[1].SP1[293] <proj_elct564_lib:fr4:schematic>  optIter=293  freq=(1.45 GHz->3.45 GHz)
+
+Iteration/Trial #293:
+  CurrentEF: 0.00390618818092915
+  Optimization variables:
+    L1 = 15.12113572643016
+    L2 = 13.71020933264577
+    W1 = 3.199411470965259
+    W2 = 5.44730484482224
+Random optimizer ends after 300 trials and 601 evaluations with EF=3.906e-03
+Optim1[1] reached the iteration limit. 
+
+Resource usage:
+    Total CPU time            =  1274.50 seconds.
+    Simulation stopwatch time = 27133.19 seconds.
+    Total stopwatch time      = 27133.75 seconds.
+
+    Memory used:  135 MBytes
+
+    Max threads used:  37
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+
